@@ -15,11 +15,9 @@ langchain-groq
 streamlit
 
 #pdf
-pypdf2
+pypdf
 
 langchain-chroma>=0.1.2
-
-langchain_huggingface
 
 chromadb
 
